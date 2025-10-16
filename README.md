@@ -209,9 +209,6 @@ fn fibonacci_memoized(n: u32, memo: &mut HashMap<u32, u128>) -> u128 {
 }
 ```
 
-## License
-
-This project is open source and available under the MIT License.
 
 ## Contributing
 
